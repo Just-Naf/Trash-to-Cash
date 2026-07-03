@@ -1,0 +1,40 @@
+
+.button-63 {
+  background-image: linear-gradient(144deg,#d6ff40, #89f342 50%,#00eb47);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  color: #ffffff;
+  font-family: Phantomsans, sans-serif;
+  font-size: 15px;
+  margin-left: 0px;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 10px 10px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.button-63:active,
+.button-63:hover {
+  outline: 0;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.tmbl-hps-edt{
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(144deg,#d6ff40, #89f342 50%,#00eb47);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+.tmbl-hps-edt:active,
+.tmbl-hps-edt:hover {
+  text-decoration: none;
+}
